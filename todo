@@ -1,0 +1,117 @@
+Question 21 of 21
+
+Problem Statement
+You have been given a task management API that needs significant optimization, production preparation, and deployment. Additionally, you must implement a caching strategy and provide comprehensive documentation including a performance analysis report. This assessment will test your ability to optimize performance, implement caching, prepare for production, deploy to the cloud, and create professional technical documentation.
+
+Your Tasks
+Task 1: Database Optimization & Performance Analysis (5 marks)
+
+Add appropriate indexes to improve query performance:
+Add a unique index to the email field in the User model
+Add an index to the userId field in the Task model
+Add a compound index on status and priority fields in the Task model
+Create a PERFORMANCE.md file that includes:
+Explanation of why each index was added
+Before and after comparison of at least one query (you can use hypothetical response times if needed)
+Identification of which endpoints benefit from these indexes
+Task 2: Caching Implementation (5 marks)
+
+Implement in-memory caching for the "Get All Tasks" endpoint:
+Store the results of the query in a variable
+Return cached results if available and less than 60 seconds old
+Clear cache when a new task is created, updated, or deleted
+Document your caching strategy in a CACHING.md file explaining:
+Why this endpoint was chosen for caching
+How cache invalidation works in your implementation
+Limitations of in-memory caching
+Task 3: Production Preparation & Security (4 marks)
+
+Create a comprehensive .gitignore file excluding all sensitive and unnecessary files.
+Add engines field to package.json specifying Node.js version.
+Ensure ALL configuration is from environment variables (no hardcoded values).
+Add a start script for production: "start": "node index.js".
+Create a .env.example file showing all required environment variables (without actual values).
+Move all development dependencies to devDependencies.
+Task 4: Cloud Deployment with Testing (3 marks)
+
+Deploy your optimized API to Render or Railway.
+Configure all necessary environment variables in the cloud platform.
+Test at least 5 different endpoints using Postman with the live URL, including:
+User registration
+User login
+Create task
+Get all tasks (to test caching)
+Update task
+Create a DEPLOYMENT_REPORT.md documenting:
+Deployment platform used
+Any challenges faced and how you resolved them
+Response times of at least 3 endpoints on the live URL
+Task 5: Professional Documentation (3 marks)
+
+Create a comprehensive README.md with:
+Project Title and Description
+Features (list at least 8 key features)
+API Documentation (all endpoints with method, path, request body example, and response example)
+Performance Optimizations (summary of indexes and caching)
+Environment Variables (detailed description of each variable)
+Installation Guide (clear step-by-step local setup)
+Deployment Guide (how to deploy this project)
+Testing Guide (how to test using Postman)
+Live Deployment Link
+Technologies Used
+Constraints
+Caching must be in-memory (do not use Redis or external services).
+You must deploy to a cloud platform (Render or Railway preferred).
+All configuration must use environment variables.
+Your API must be fully functional on the live URL.
+All documentation must be in proper Markdown format.
+You must provide evidence of testing (screenshots).
+Sample Output Structure
+Your submission should contain:
+
+project-folder/
+├── models/
+│   ├── user.model.js (with unique index on email)
+│   └── task.model.js (with indexes on userId and compound on status+priority)
+├── controllers/
+│   └── task.controller.js (with caching implementation)
+├── .gitignore
+├── .env.example
+├── package.json (with engines, proper scripts, correct dependencies)
+├── README.md (comprehensive professional documentation)
+├── PERFORMANCE.md (indexing explanation and analysis)
+├── CACHING.md (caching strategy explanation)
+├── DEPLOYMENT_REPORT.md (deployment details and response times)
+└── screenshots/
+    ├── deployment-dashboard.png
+    ├── postman-test-1.png
+    ├── postman-test-2.png
+    ├── postman-test-3.png
+    ├── postman-test-4.png
+    └── postman-test-5.png
+Submission Guidelines
+Implement all optimizations and features in your project.
+Create all required documentation files:
+README.md
+PERFORMANCE.md
+CACHING.md
+DEPLOYMENT_REPORT.md
+.env.example
+Take comprehensive screenshots (minimum 6):
+Cloud platform dashboard showing successful deployment
+5 different Postman tests using the live URL
+(Optional) GitHub repository showing your README
+Create a SUBMISSION_CHECKLIST.md with checkboxes confirming:
+ All 3 indexes implemented
+ Caching implemented with invalidation
+ .gitignore and .env.example created
+ All configs use environment variables
+ Deployed successfully to cloud platform
+ 5 endpoints tested on live URL
+ All documentation files created
+ Screenshots included
+Zip your entire project folder (including all documentation and screenshots).
+Upload the zip file
+Upload your answer.
+
+
